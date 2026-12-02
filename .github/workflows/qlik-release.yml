@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   release:
-    uses: bitmetric-qlik-git-automation/qlik-git-automation/.github/workflows/release.yml@v2
+    uses: bitmetric-bv/qlik-git-automation/.github/workflows/release.yml@feature/qlik-process-v4
     with:
-      automation_repo: bitmetric-qlik-git-automation/qlik-git-automation
-      automation_ref: v2
+      automation_repo: bitmetric-bv/qlik-git-automation
+      automation_ref: feature/qlik-process-v4
