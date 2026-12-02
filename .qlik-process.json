@@ -6,6 +6,6 @@
     ".github/workflows/qlik-qa-published.yml": "fb3d1549da10451945063bf666854ca671f1d056cf0384da3059c0c9c7819d66",
     ".github/workflows/qlik-release.yml": "2f1659acbc2578450e6ac28739905a67629e8478ece0d1668fb8b8891bfb33c3",
     ".github/workflows/qlik-stamp-hotfix.yml": "36c72939c196383ec1403ec1f8e29438e1bc43ddac90a0873972aa13af0c676d",
-    ".github/workflows/qlik-stamp.yml": "1df302648365dd4aa306ea9de253e09899bf1ebde9c92626eb3cd3517cda3375"
+    ".github/workflows/qlik-stamp.yml": "a3bfb3b842471eb7299c8f9edc3a199d82c1fe1ad48b75a2c06d429ff829c8ab"
   }
 }
